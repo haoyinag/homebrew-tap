@@ -1,6 +1,6 @@
 cask "agent-quota" do
-  version "0.6.4"
-  sha256 "076f0ae007c0ef9050737076c971530f1f3747d174fc7fc8eaeed9a0c7ba332f"
+  version "0.6.5"
+  sha256 "0523d9fb9021a4e83efcd73f63c260533a0879b2fea0fac1954ba34af7547b39"
 
   url "https://github.com/haoyinag/AgentQuota/releases/download/v#{version}/AgentQuota-macos-universal.dmg",
       verified: "github.com/haoyinag/AgentQuota/"
